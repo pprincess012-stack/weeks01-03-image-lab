@@ -144,8 +144,8 @@ def run_lab(image_path: str, output_dir: str) -> dict:
         "task4": create_blur_and_edges(image_path, output_dir),
     }
 
-def main() -> None:
-    image_path = "images/original.jpg"
+def main() -> None: 
+    image_path = "IMG_20261127_194527.jpg"
     output_dir = "outputs/"
     _ensure_dir(output_dir)
     results = run_lab(image_path, output_dir)
